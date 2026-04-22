@@ -8,7 +8,7 @@ repository = "https://github.com/ethereum/fe"
 
 [dependencies]
 hex="0.4"
-bytes = "1.3"
+bytes = "1.11"
 colored = "2.0"
 ethabi = { default-features = false, features = ["full-serde"], version = "18.0" }
 indexmap = "1.6.2"
